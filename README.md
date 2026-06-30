@@ -162,11 +162,3 @@ try {
 ## Examples
 
 A complete Slim 4 integration example is available under [`examples/slim-app/`](examples/slim-app/) with multiple send modes and status checking.
-
-## Contributing
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
-
-## License
-
-MIT © Loga Engineering — see [LICENSE](LICENSE) for details.

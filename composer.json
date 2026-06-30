@@ -1,0 +1,29 @@
+{
+    "name": "loga-engineering/sms-sdk",
+    "description": "SDK officiel PHP pour LOGA SMS API",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Loga Engineering",
+            "email": "support@loga-engineering.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Loga\\Sms\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Loga\\Sms\\Tests\\": "tests/"
+        }
+    }
+}

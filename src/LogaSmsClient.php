@@ -22,13 +22,13 @@ class LogaSmsClient
     private $timeout;
 
     public function __construct(
-        string $clientId = null,
-        string $clientSecret = null,
-        string $apiKey = null,
-        string $baseUrl = null,
-        string $defaultSenderName = null,
-        string $defaultCallbackUrl = null,
-        int    $timeout = null
+        ?string $clientId = null,
+        ?string $clientSecret = null,
+        ?string $apiKey = null,
+        ?string $baseUrl = null,
+        ?string $defaultSenderName = null,
+        ?string $defaultCallbackUrl = null,
+        ?int    $timeout = null
     )
     {
         $this->clientId = $clientId ?? getenv('LOGA_SMS_CLIENT_ID');
@@ -89,9 +89,9 @@ class LogaSmsClient
         string  $to,
         string  $message,
         string  $priority,
-        ?string $senderName,
-        ?string $callbackUrl,
-        ?string $idempotencyKey
+        ?string $senderName = null,
+        ?string $callbackUrl = null,
+        ?string $idempotencyKey = null
     ): SMSSendResponse
     {
         $this->ensureAuthenticated();
@@ -131,9 +131,9 @@ class LogaSmsClient
         string $to,
         string $message,
         string $priority = SmsPriority::QUEUED,
-        string $senderName = null,
-        string $callbackUrl = null,
-        string $idempotencyKey = null
+        ?string $senderName = null,
+        ?string $callbackUrl = null,
+        ?string $idempotencyKey = null
     ): SMSSendResponse
     {
         try {
@@ -147,7 +147,7 @@ class LogaSmsClient
         }
     }
 
-    public function checkStatus(string $externalRefNo = null, string $idempotencyKey = null): SmsStatusResponse
+    public function checkStatus(?string $externalRefNo = null, ?string $idempotencyKey = null): SmsStatusResponse
     {
         try {
             return $this->attemptStatus($externalRefNo, $idempotencyKey);
@@ -160,7 +160,7 @@ class LogaSmsClient
         }
     }
 
-    private function attemptStatus(string $externalRefNo = null, string $idempotencyKey = null): SmsStatusResponse
+    private function attemptStatus(?string $externalRefNo = null, ?string $idempotencyKey = null): SmsStatusResponse
     {
         if (!$externalRefNo && !$idempotencyKey) {
             throw new \InvalidArgumentException('Either externalRefNo or idempotencyKey is required');

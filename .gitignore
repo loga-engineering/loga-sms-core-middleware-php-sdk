@@ -5,6 +5,8 @@ composer.lock
 ### PHP ###
 *.class
 *.log
+phpunit.xml
+.phpunit.result.cache
 
 ### OS ###
 .DS_Store

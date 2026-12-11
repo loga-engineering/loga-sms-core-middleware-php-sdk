@@ -159,6 +159,16 @@ try {
 | `SmsStatusResponse` | `getExternalRefNo()`, `getStatus()`, `getReceiverAddress()`, `getCreatedAt()`, `getUpdatedAt()`, `getMessage()` |
 | `SmsPriority` | Constants: `QUEUED`, `INSTANT`, `TRANSACTION`, `CAMPAIGN` |
 
+## Versioning and support
+
+| SDK line | API V1 | API V2 | Branch | Status |
+|---|---|---|---|---|
+| 2.x | Yes, unchanged | Yes | `main`, `2.x` | Active |
+| 1.x | Yes | No | `1.x` | Maintenance (bug and security fixes) |
+
+The SDK follows [Semantic Versioning](https://semver.org/). See [VERSIONING.md](VERSIONING.md) for the
+branch model, support periods, deprecation policy and release process.
+
 ## Examples
 
 A complete Slim 4 integration example is available under [`examples/slim-app/`](examples/slim-app/) with multiple send modes and status checking.

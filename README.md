@@ -274,7 +274,7 @@ http_response_code(204);
 
 | SDK line | API V1 | API V2 | Branch | Status |
 |---|---|---|---|---|
-| 2.x | Yes, unchanged | Yes | `main` | Active |
+| 2.x | Yes, unchanged | Yes | `main`, `2.x` | Active |
 | 1.x | Yes | No | `1.x` | Maintenance (bug and security fixes) |
 
 The SDK follows [Semantic Versioning](https://semver.org/). See [VERSIONING.md](VERSIONING.md) for the

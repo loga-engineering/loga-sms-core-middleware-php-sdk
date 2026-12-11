@@ -10,10 +10,20 @@ Please use the [GitHub Issues](https://github.com/loga-engineering/loga-sms-php-
 - Expected vs actual behaviour
 - SDK version, PHP version, and OS
 
+## Which branch to target
+
+| Change | Target branch |
+|---|---|
+| New feature, fix for the current line (2.x) | `main` |
+| Fix needed in both 2.x and 1.x | `main`, then a backport pull request to `1.x` (`git cherry-pick -x`, title `[1.x] ...`) |
+| Fix for code that only exists in 1.x | `1.x` |
+
+Features are never added to `1.x`. See [VERSIONING.md](VERSIONING.md) for the full policy.
+
 ## How to Submit Changes
 
 1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+2. Create a feature branch from the target branch (`git checkout -b feature/amazing-feature`)
 3. Commit your changes (see commit convention below)
 4. Push to your fork
 5. Open a Pull Request

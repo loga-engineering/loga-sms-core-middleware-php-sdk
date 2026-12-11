@@ -1,0 +1,16 @@
+<?php
+
+namespace Loga\Sms\Models\V2;
+
+final class MessageStatus
+{
+    const PENDING = 'PENDING';
+    const QUEUED = 'QUEUED';
+    const SENT = 'SENT';
+    const FAILED = 'FAILED';
+    const ERROR = 'ERROR';
+
+    private function __construct()
+    {
+    }
+}

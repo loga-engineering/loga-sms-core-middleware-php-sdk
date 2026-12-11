@@ -25,5 +25,10 @@
         "psr-4": {
             "Loga\\Sms\\Tests\\": "tests/"
         }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "2.x-dev"
+        }
     }
 }
